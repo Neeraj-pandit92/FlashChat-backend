@@ -30,7 +30,7 @@ app.add_middleware(
 
 # ─── ADMIN CONFIG ──────────────────────────────────────────────────────────────
 # Set your admin user ID here — this user gets admin privileges
-ADMIN_USER_ID = "a302116d-7f08-4d82-8080-7ae74863610b"
+ADMIN_USER_ID = "04e0d137-5736-4e14-8a80-8e35cd206d2e"
 
 # ─── IN-MEMORY STORAGE ────────────────────────────────────────────────────────
 
